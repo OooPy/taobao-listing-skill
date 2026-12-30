@@ -1,0 +1,25 @@
+{
+  "template": "inputs/template.xlsx",
+  "vip_dir": "inputs/vip",
+  "output": "output",
+  "brand": "示例品牌",
+  "purchases": [
+    {
+      "file": "inputs/purchase.xlsx",
+      "sheet": "采购",
+      "key": "货号"
+    }
+  ],
+  "seasons": {
+    "其他": {
+      "wear": "秋季",
+      "launch": "2026年秋季",
+      "title": "秋季"
+    },
+    "靴类": {
+      "wear": "冬季",
+      "launch": "2026年冬季",
+      "title": "冬季"
+    }
+  }
+}
